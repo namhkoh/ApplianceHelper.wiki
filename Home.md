@@ -1,1 +1,1 @@
-Welcome to the ApplianceHelper wiki!
+The following page contains a list of all papers to be considered in the writing process. 
