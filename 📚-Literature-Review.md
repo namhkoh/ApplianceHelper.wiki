@@ -23,7 +23,7 @@ Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mix
 [INSERT SUMMARY].
 
 ***
-
+_PDF copies of the papers are stored in the repository under `/Literature Review`_
 
 Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mixed-Reality Telepresence. 
 > @inproceedings{thoravi2019loki,
@@ -34,8 +34,9 @@ Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mix
   year={2019}
 }. 
 
-[INSERT SUMMARY]. 
+[INSERT SUMMARY].
 
+***
 
 
 
