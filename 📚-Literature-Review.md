@@ -4,6 +4,6 @@
 * Title
 * BibTex reference
 * Short summary of paper:
-** What is the problem?
-** How was the problem addressed? 
-** What was the contribution and results? 
+> What is the problem?
+> How was the problem addressed? 
+> What was the contribution and results? 
