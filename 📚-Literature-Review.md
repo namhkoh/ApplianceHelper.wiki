@@ -9,7 +9,7 @@
 > What was the contribution and results?   
 
 ### Papers
-PDF copies of the papers are stored in the repository under `/Literature Review`
+_PDF copies of the papers are stored in the repository under `/Literature Review`_
 
 Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mixed-Reality Telepresence. 
 > @inproceedings{thoravi2019loki,
