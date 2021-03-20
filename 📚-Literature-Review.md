@@ -11,7 +11,7 @@
 ### Papers
 _PDF copies of the papers are stored in the repository under `/Literature Review`_
 
-**Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mixed-Reality Telepresence. **
+**Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mixed-Reality Telepresence.**
 > @inproceedings{thoravi2019loki,
   title={Loki: Facilitating remote instruction of physical tasks using bi-directional mixed-reality telepresence},
   author={Thoravi Kumaravel, Balasaravanan and Anderson, Fraser and Fitzmaurice, George and Hartmann, Bjoern and Grossman, Tovi},
@@ -47,7 +47,7 @@ _PDF copies of the papers are stored in the repository under `/Literature Review
 [INSERT SUMMARY].
 
 ***
-An Evaluation of an Augmented Reality Multimodal Interface Using Speech and Paddle Gestures
+**An Evaluation of an Augmented Reality Multimodal Interface Using Speech and Paddle Gestures**
 > @inproceedings{irawati2006evaluation,
   title={An evaluation of an augmented reality multimodal interface using speech and paddle gestures},
   author={Irawati, Sylvia and Green, Scott and Billinghurst, Mark and Duenser, Andreas and Ko, Heedong},
