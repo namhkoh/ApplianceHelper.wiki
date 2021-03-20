@@ -22,6 +22,8 @@ Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mix
 
 [INSERT SUMMARY].
 
+***
+
 
 Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mixed-Reality Telepresence. 
 > @inproceedings{thoravi2019loki,
