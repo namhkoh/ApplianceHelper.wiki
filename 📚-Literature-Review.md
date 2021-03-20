@@ -20,7 +20,20 @@ Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mix
   year={2019}
 }. 
 
+[INSERT SUMMARY].
+
+
+Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mixed-Reality Telepresence. 
+> @inproceedings{thoravi2019loki,
+  title={Loki: Facilitating remote instruction of physical tasks using bi-directional mixed-reality telepresence},
+  author={Thoravi Kumaravel, Balasaravanan and Anderson, Fraser and Fitzmaurice, George and Hartmann, Bjoern and Grossman, Tovi},
+  booktitle={Proceedings of the 32nd Annual ACM Symposium on User Interface Software and Technology},
+  pages={161--174},
+  year={2019}
+}. 
+
 [INSERT SUMMARY]. 
+
 
 
 
